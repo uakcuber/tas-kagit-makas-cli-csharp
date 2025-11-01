@@ -1,0 +1,1 @@
+taş kağıt makas cli 
